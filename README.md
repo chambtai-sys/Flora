@@ -6,7 +6,7 @@
  | |__  | | ___  _ __ __ _
  |  __| | |/ _ \ | '__/ _` |
  | |    | | (_) | | | (_| |
- |_|    |_|\___/|_|  \__,_|
+ |_|    |_|\___/|_|  \__,_| beta
 ```
 
 **Flora** is a powerful CLI that lets you sprout new APIs and tools in seconds.
