@@ -15,6 +15,12 @@ and everything it generates run on plain Node 18+, no `npm install` needed.
 
 ![Flora terminal — real output](docs/screenshots/cli-terminal.png)
 
+## Trailer
+
+[![Watch the trailer](docs/trailer-poster.jpg)](docs/trailer.mp4)
+
+*Click the poster to watch — 29 seconds — rescue #3, plant a project. Peace, Jules.*
+
 ## ✨ What's new in 2.0 (vs the beta)
 
 - 🌸 **Two new templates** — `mcp` (MCP server over stdio JSON-RPC) and
